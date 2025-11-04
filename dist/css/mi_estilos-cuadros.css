@@ -1,0 +1,33 @@
+.productos-section {
+  background-color: #1220db; /* fondo azul */
+  padding: 50px 0;
+}
+
+.producto-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(212, 177, 19, 0.938);
+  transition: transform 0.3s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-8px);
+}
+
+.producto-card img {
+  height: 150px;
+  object-fit: cover;
+}
+
+.btn-producto {
+  background-color: #0f0304; /* rojo personalizado */
+  border: none;
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.btn-producto:hover {
+  background-color: #ddd8d9;
+}

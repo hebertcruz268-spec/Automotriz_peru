@@ -1,0 +1,15 @@
+.personal-foto {
+  width: 150px;               /* tamaño de la imagen */
+  height: 150px;
+  object-fit: cover;          /* recorta la imagen sin deformarla */
+  border-radius: 50%;         /* 🔵 hace que la imagen sea circular */
+  border: 3px solid #c9b92d;  /* borde de color azul (puedes cambiarlo) */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* sombra suave */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* efecto al pasar el mouse */
+.personal-foto:hover {
+  transform: scale(1.05);    /* agranda un poco */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
